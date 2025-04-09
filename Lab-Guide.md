@@ -804,7 +804,7 @@ In this action change the name to _Check workflow stage_ and select insert data 
         - Navigate in a separate tab to [https://portal.azure.com/#view/Microsoft_Azure_Billing/SubscriptionsBladeV2](https://portal.azure.com/#view/Microsoft_Azure_Billing/SubscriptionsBladeV2)
         - Open the subscription and navigate to "**Settings/Resource Provider**" and search for "**Microsoft.Web**", select it and click "**Register**" and wait for the registration to finish and try the sign-in in the other tab again
         ![MailNotifier-LogicApp-ResourceProviderRegistration.jpg](img/MailNotifier-LogicApp-ResourceProviderRegistration.jpg)
-    - Sign in with the admin account (++++@lab.CloudCredential(TCLAB405CredPool).AdministrativeUsername++++)
+    - Sign in with the admin account
     ![MailNotifier-LogicApp-SignInAdmin.jpg](img/MailNotifier-LogicApp-SignInAdmin.jpg)
     - In the parameters section of the action set the following values:
         - "**Name**" of the action is dependent on the switch case
